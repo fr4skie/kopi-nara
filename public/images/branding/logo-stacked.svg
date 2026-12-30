@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" fill="none" role="img" aria-label="KOPI NARA">
+  <!-- Monogram mark centered -->
+  <g transform="translate(88, 16)">
+    <rect x="0" y="0" width="64" height="64" rx="14" stroke="#A77B53" stroke-width="1.2" stroke-opacity="0.45"/>
+    <path d="M16 49V16h4.2L43.5 43.2V16h4v33h-4.2L20 21.8V49H16z" fill="#211A17"/>
+    <path d="M12.5 16h10M12.5 49h10M40 16h10" stroke="#211A17" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M38.5 12.2C45.8 8.2 52.8 10.6 55 17.5C48.8 20.2 41.8 18.2 38.5 12.2Z" fill="#A77B53"/>
+    <path d="M40.3 13.2C44.5 14.8 49.1 15.9 53.4 16.8" stroke="#F7F4EF" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="120" y="114" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="26" font-weight="600" letter-spacing="4.8" fill="#211A17">KOPI NARA</text>
+  <line x1="78" y1="126" x2="162" y2="126" stroke="#A77B53" stroke-width="0.9" stroke-opacity="0.6"/>
+  <text x="120" y="142" text-anchor="middle" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-size="8.2" font-weight="500" letter-spacing="3.2" fill="#A77B53">A MOMENT WORTH SAVORING</text>
+</svg>

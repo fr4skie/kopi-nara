@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f7f4ef;
+    color: #211a17;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #f7f4ef;
+    color: #211a17;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #a77b53;
+    color: #f7f4ef;
+  }
+}
+
+/* Offset sticky navbar for smooth anchor navigation */
+section[id] {
+  scroll-margin-top: 5rem;
+}
